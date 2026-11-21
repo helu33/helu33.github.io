@@ -1,0 +1,8 @@
+# Hugo 生成的文件，不用上传
+public/
+resources/_gen/
+.hugo_build.lock
+
+# Obsidian 的个人窗口布局，不用上传
+.obsidian/workspace*.json
+.claude/

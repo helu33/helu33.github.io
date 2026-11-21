@@ -1,0 +1,58 @@
+# ============================================
+#  网站主配置文件：改网站名字、简介、主题都在这里
+# ============================================
+
+baseURL = "https://helu33.github.io/"
+locale = "zh-cn"
+defaultContentLanguage = "zh"
+title = "我的成长笔记"           # ← 网站名字，改这里
+theme = "PaperMod"               # ← 主题名字，换主题改这里
+hasCJKLanguage = true            # 正确统计中文字数和阅读时间
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 10
+
+[params]
+  description = "记录学习、项目和 AI 使用"   # ← 一句话简介
+  author = "helu33"
+  defaultTheme = "auto"          # 跟随系统自动切换浅色/深色
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  ShowShareButtons = false
+  DateFormat = "2006-01-02"
+
+  # 首页顶部的欢迎语
+  [params.homeInfoParams]
+    Title = "你好，欢迎来到我的成长笔记 👋"
+    Content = "记录学习、项目和 AI 使用。"
+
+  # 首页的社交图标（以后有 B 站可以照着加一段）
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/helu33"
+
+# 顶部菜单
+[menus]
+  [[menus.main]]
+    name = "文章"
+    pageRef = "/posts"
+    weight = 10
+  [[menus.main]]
+    name = "归档"
+    pageRef = "/archives"
+    weight = 20
+  [[menus.main]]
+    name = "作品"
+    pageRef = "/works"
+    weight = 30
+  [[menus.main]]
+    name = "关于我"
+    pageRef = "/about"
+    weight = 40
+
+[markup.goldmark.renderer]
+  unsafe = true
